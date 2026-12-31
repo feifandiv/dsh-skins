@@ -1,4 +1,4 @@
-# Skins — global skin pack for DeepSeek Harness
+# Claude-inspired skins — global skin pack for DeepSeek Harness
 
 [![npm](https://img.shields.io/npm/v/@fanfan4589/dsh-skins)](https://www.npmjs.com/package/@fanfan4589/dsh-skins) [![license](https://img.shields.io/npm/l/@fanfan4589/dsh-skins)](./LICENSE)
 
